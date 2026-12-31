@@ -16,3 +16,9 @@
 - 👤 [Explore the creator's projects](https://go.ondev.store/baryanmuchen-pixel).
 - 🌍 [Create with OMGithub](https://go.ondev.store/).
 <!-- omgithub:readme:end -->
+
+## NIGHT//SHIFT — Midnight Run
+
+A playable neon-highway arcade prototype built for this project. Open `index.html` in the preview or serve the repository root over HTTP. Drive with **W/A/S/D** or the arrow keys, hold **Space** to drift, and hold **Shift** to boost. The weather button cycles heavy rain, light rain, and dry asphalt; mobile users get touch controls.
+
+See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the UE5 production architecture, core run loop, Lumen/Nanite setup notes, and C++/Blueprint starter layout. The current browser game is a lightweight prototype and does not execute Unreal Engine rendering features.

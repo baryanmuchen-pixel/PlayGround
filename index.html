@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#07090d" />
+  <link rel="icon" href="data:," />
+  <title>NIGHT//SHIFT — Midnight Run</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" aria-label="Playable midnight street racing game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Night Shift home"><span class="brand-mark">N</span><span>NIGHT<span class="brand-slash">//</span>SHIFT</span></a>
+      <div class="session-tag"><span class="live-dot"></span> LIVE STREET SESSION <i>•</i> TOKYO BAY / 02:17 AM</div>
+      <button id="weatherBtn" class="weather-btn" aria-label="Change weather"><span class="weather-icon">⌁</span><span id="weatherLabel">RAIN / HEAVY</span><span class="chevron">⌄</span></button>
+    </header>
+    <section class="left-stack">
+      <div class="eyebrow"><span class="eyebrow-line"></span> NIGHT RUN / 01</div>
+      <div class="run-title">AFTER<br><em>HOURS</em></div>
+      <div class="route-card">
+        <span class="card-label">CURRENT ROUTE</span>
+        <strong>SHUTO EXPRESSWAY</strong>
+        <span class="route-sub">BAYSIDE LOOP <b>↗</b> 18.4 KM</span>
+      </div>
+      <div class="objective"><span class="objective-icon">✳</span><span><b>MAKE SOME NOISE</b><small>Hold a drift to build heat &amp; score</small></span></div>
+    </section>
+    <section class="right-stack">
+      <div class="speed-card"><span class="card-label">VELOCITY <span>KM/H</span></span><div class="speed-row"><strong id="speed">000</strong><span class="gear">GEAR<br><b id="gear">1</b></span></div><div class="speed-track"><i id="speedFill"></i></div></div>
+      <div class="score-card"><span class="card-label">RUN SCORE</span><strong id="score">000000</strong><small id="multiplier">1.0x&nbsp; STYLE MULTIPLIER</small></div>
+      <div class="heat-card"><div class="heat-head"><span class="card-label">PURSUIT HEAT</span><span id="heatLabel">LOW</span></div><div class="heat-track"><i id="heatFill"></i><span></span><span></span><span></span><span></span></div><div class="heat-foot"><span>NO EYES</span><span>THEY'RE ON YOU</span></div></div>
+    </section>
+    <div class="bottom-left"><span class="weather-pulse"></span><span id="roadState">WET SURFACE</span><i>•</i><span>GRIP 62%</span></div>
+    <div class="bottom-center"><div class="drift-readout" id="driftReadout"><span>DRIFTING</span><b id="driftPoints">+000</b></div><div class="control-hint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> DRIVE <span>·</span> <kbd>SPACE</kbd> E-BRAKE <span>·</span> <kbd>SHIFT</kbd> BOOST</div></div>
+    <div class="bottom-right"><span>URUSAI GARAGE</span><b>01 <i>/</i> 04</b><span class="car-name">KAIYO <strong>GT-RS</strong></span></div>
+    <div class="mobile-controls" aria-label="Touch driving controls">
+      <div class="steer-controls"><button data-control="left">◀</button><button data-control="right">▶</button></div>
+      <div class="pedal-controls"><button data-control="brake">BRAKE</button><button data-control="drift">DRIFT</button><button data-control="boost">BOOST</button><button data-control="throttle">GO</button></div>
+    </div>
+    <div class="toast" id="toast"></div>
+    <div class="pause-overlay" id="pauseOverlay"><div class="pause-panel"><span class="eyebrow">NIGHT//SHIFT — ARCADE BUILD</span><h1>RUN <em>ENDED</em></h1><p id="endMessage">The city is still awake.</p><div class="result-line"><span>FINAL SCORE</span><b id="finalScore">000000</b></div><div class="result-line"><span>BEST DRIFT</span><b id="bestDrift">0 m</b></div><button id="restartBtn" class="ignite-btn">RUN IT BACK <span>↗</span></button><small>Press ENTER or tap to launch another run</small></div></div>
+    <div class="toast-status" id="status">FULL THROTTLE · STAY SHARP</div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
